@@ -1,0 +1,8 @@
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.008s
+
+OK
+Who had moderate severity? {'query': {'target_column': 'AESEV', 'filter_value': 'MODERATE'}, 'subject_count': 1, 'subject_ids': ['01']}
+Who had headache? {'query': {'target_column': 'AETERM', 'filter_value': 'HEADACHE'}, 'subject_count': 1, 'subject_ids': ['01']}
+Who had cardiac events? {'query': {'target_column': 'AESOC', 'filter_value': 'CARDIAC'}, 'subject_count': 1, 'subject_ids': ['03']}

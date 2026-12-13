@@ -1,0 +1,5 @@
+"script","exit_status","result"
+"question_1_sdtm/01_create_ds_domain.R",0,"PASS"
+"question_2_adam/create_adsl.R",0,"PASS"
+"question_3_tlg/01_create_ae_summary_table.R",0,"PASS"
+"question_3_tlg/02_create_visualizations.R",0,"PASS"

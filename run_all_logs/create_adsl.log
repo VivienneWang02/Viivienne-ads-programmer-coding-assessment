@@ -1,0 +1,39 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+
+--- ADSL Quality Control Summary ---
+Number of records: 306 
+Number of subjects: 306 
+Number of variables: 35 
+Number of ITT subjects: 306 
+Missing TRTSDTM: 52 
+Missing TRTEDTM: 54 
+Missing LSTAVLDT: 0 
+
+Age Group Distribution:
+
+    >50 18 - 50 
+    305       1 
+
+ITT Population:
+
+  Y 
+306 
+
+Treatment Start Time Imputation Flags:
+
+   H <NA> 
+ 254   52 
+
+ADSL dataset exported successfully.
+
+Exit status: 0 

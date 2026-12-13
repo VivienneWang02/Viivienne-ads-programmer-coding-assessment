@@ -1,0 +1,58 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package ‘sdtm.oak’ was built under R version 4.3.3 
+
+--- DS Quality Control Summary ---
+Number of records: 850 
+Number of subjects: 306 
+Number of variables: 12 
+
+Missing values by variable:
+ STUDYID   DOMAIN  USUBJID    DSSEQ   DSTERM  DSDECOD    DSCAT VISITNUM 
+       0        0        0        0        0        0        0        0 
+   VISIT    DSDTC  DSSTDTC   DSSTDY 
+       0        0        0       52 
+
+Disposition category distribution:
+
+ DISPOSITION EVENT        OTHER EVENT PROTOCOL MILESTONE 
+               306                290                254 
+
+Standardized disposition term distribution:
+
+              ADVERSE EVENT                   COMPLETED 
+                         92                         110 
+                      DEATH             Final Lab Visit 
+                          3                         254 
+      Final Retrieval Visit            LACK OF EFFICACY 
+                         36                           4 
+          LOST TO FOLLOW-UP          PHYSICIAN DECISION 
+                          2                           3 
+         PROTOCOL VIOLATION                  RANDOMIZED 
+                          6                         254 
+             SCREEN FAILURE STUDY TERMINATED BY SPONSOR 
+                         52                           7 
+      WITHDRAWAL BY SUBJECT 
+                         27 
+
+Records with missing study day:
+# A tibble: 1 × 3
+  DSCAT             DSDECOD            n
+  <chr>             <chr>          <int>
+1 DISPOSITION EVENT SCREEN FAILURE    52
+
+All programmed QC checks passed.
+
+DS dataset exported successfully.
+
+Exit status: 0 

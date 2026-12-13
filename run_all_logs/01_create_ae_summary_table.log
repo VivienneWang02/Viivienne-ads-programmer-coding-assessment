@@ -1,0 +1,655 @@
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package ‘gt’ was built under R version 4.3.3 
+
+--- AE Summary Table Quality Control ---
+Safety population: 254 
+Total TEAE records: 1122 
+Subjects with at least one TEAE: 217 
+Overall TEAE incidence: 85.4 %
+Number of system organ classes: 23 
+
+Safety population by treatment arm:
+# A tibble: 3 × 2
+  ACTARM                   N
+  <chr>                <int>
+1 Placebo                 86
+2 Xanomeline High Dose    72
+3 Xanomeline Low Dose     96
+
+Subjects with TEAEs by treatment arm:
+# A tibble: 3 × 4
+  ACTARM                   N     n Percentage
+  <chr>                <int> <int>      <dbl>
+1 Placebo                 86    65       75.6
+2 Xanomeline High Dose    72    68       94.4
+3 Xanomeline Low Dose     96    84       87.5
+
+AE summary table exported successfully.
+<div id="foutwcrtne" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+  <style>#foutwcrtne table {
+  font-family: Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#foutwcrtne thead, #foutwcrtne tbody, #foutwcrtne tfoot, #foutwcrtne tr, #foutwcrtne td, #foutwcrtne th {
+  border-style: none;
+}
+
+#foutwcrtne p {
+  margin: 0;
+  padding: 0;
+}
+
+#foutwcrtne .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333333;
+  font-size: 12px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #FFFFFF;
+  width: 100%;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #A8A8A8;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #A8A8A8;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#foutwcrtne .gt_title {
+  color: #333333;
+  font-size: 125%;
+  font-weight: initial;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #FFFFFF;
+  border-bottom-width: 0;
+}
+
+#foutwcrtne .gt_subtitle {
+  color: #333333;
+  font-size: 85%;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #FFFFFF;
+  border-top-width: 0;
+}
+
+#foutwcrtne .gt_heading {
+  background-color: #FFFFFF;
+  text-align: center;
+  border-bottom-color: #FFFFFF;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_col_heading {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#foutwcrtne .gt_column_spanner_outer {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#foutwcrtne .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#foutwcrtne .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#foutwcrtne .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#foutwcrtne .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#foutwcrtne .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#foutwcrtne .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#foutwcrtne .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#foutwcrtne .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#foutwcrtne .gt_row {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#foutwcrtne .gt_stub {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#foutwcrtne .gt_stub_row_group {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#foutwcrtne .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#foutwcrtne .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#foutwcrtne .gt_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#foutwcrtne .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#foutwcrtne .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_grand_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#foutwcrtne .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#foutwcrtne .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_footnotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#foutwcrtne .gt_sourcenotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#foutwcrtne .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#foutwcrtne .gt_left {
+  text-align: left;
+}
+
+#foutwcrtne .gt_center {
+  text-align: center;
+}
+
+#foutwcrtne .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#foutwcrtne .gt_font_normal {
+  font-weight: normal;
+}
+
+#foutwcrtne .gt_font_bold {
+  font-weight: bold;
+}
+
+#foutwcrtne .gt_font_italic {
+  font-style: italic;
+}
+
+#foutwcrtne .gt_super {
+  font-size: 65%;
+}
+
+#foutwcrtne .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#foutwcrtne .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#foutwcrtne .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#foutwcrtne .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#foutwcrtne .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#foutwcrtne .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#foutwcrtne .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#foutwcrtne .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#foutwcrtne div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+  <table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_title gt_font_normal" style><span class='gt_from_md'><strong>Summary of Treatment-Emergent Adverse Events by System Organ Class</strong></span></td>
+    </tr>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style>Safety Population</td>
+    </tr>
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="1" colspan="1" scope="col" id="label"><span class='gt_from_md'><strong>System Organ Class</strong></span></th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_1"><span class='gt_from_md'><strong>Placebo</strong><br />
+N = 86</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_2"><span class='gt_from_md'><strong>Xanomeline High Dose</strong><br />
+N = 72</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_3"><span class='gt_from_md'><strong>Xanomeline Low Dose</strong><br />
+N = 96</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_0"><span class='gt_from_md'><strong>Total</strong><br />
+(N = 254)</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">Subjects with at least one TEAE</td>
+<td headers="stat_1" class="gt_row gt_center">65 (75.6%)</td>
+<td headers="stat_2" class="gt_row gt_center">68 (94.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">84 (87.5%)</td>
+<td headers="stat_0" class="gt_row gt_center">217 (85.4%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">GENERAL DISORDERS AND ADMINISTRATION SITE CONDITIONS</td>
+<td headers="stat_1" class="gt_row gt_center">21 (24.4%)</td>
+<td headers="stat_2" class="gt_row gt_center">36 (50.0%)</td>
+<td headers="stat_3" class="gt_row gt_center">51 (53.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">108 (42.5%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">SKIN AND SUBCUTANEOUS TISSUE DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">20 (23.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">39 (54.2%)</td>
+<td headers="stat_3" class="gt_row gt_center">39 (40.6%)</td>
+<td headers="stat_0" class="gt_row gt_center">98 (38.6%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">NERVOUS SYSTEM DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">8 (9.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">23 (31.9%)</td>
+<td headers="stat_3" class="gt_row gt_center">22 (22.9%)</td>
+<td headers="stat_0" class="gt_row gt_center">53 (20.9%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">GASTROINTESTINAL DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">17 (19.8%)</td>
+<td headers="stat_2" class="gt_row gt_center">19 (26.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">15 (15.6%)</td>
+<td headers="stat_0" class="gt_row gt_center">51 (20.1%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">CARDIAC DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">12 (14.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">14 (19.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">14 (14.6%)</td>
+<td headers="stat_0" class="gt_row gt_center">40 (15.7%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">INFECTIONS AND INFESTATIONS</td>
+<td headers="stat_1" class="gt_row gt_center">16 (18.6%)</td>
+<td headers="stat_2" class="gt_row gt_center">13 (18.1%)</td>
+<td headers="stat_3" class="gt_row gt_center">9 (9.4%)</td>
+<td headers="stat_0" class="gt_row gt_center">38 (15.0%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">PSYCHIATRIC DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">10 (11.6%)</td>
+<td headers="stat_2" class="gt_row gt_center">7 (9.7%)</td>
+<td headers="stat_3" class="gt_row gt_center">11 (11.5%)</td>
+<td headers="stat_0" class="gt_row gt_center">28 (11.0%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">RESPIRATORY, THORACIC AND MEDIASTINAL DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">8 (9.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">10 (13.9%)</td>
+<td headers="stat_3" class="gt_row gt_center">9 (9.4%)</td>
+<td headers="stat_0" class="gt_row gt_center">27 (10.6%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">INVESTIGATIONS</td>
+<td headers="stat_1" class="gt_row gt_center">10 (11.6%)</td>
+<td headers="stat_2" class="gt_row gt_center">5 (6.9%)</td>
+<td headers="stat_3" class="gt_row gt_center">7 (7.3%)</td>
+<td headers="stat_0" class="gt_row gt_center">22 (8.7%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">MUSCULOSKELETAL AND CONNECTIVE TISSUE DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">4 (4.7%)</td>
+<td headers="stat_2" class="gt_row gt_center">7 (9.7%)</td>
+<td headers="stat_3" class="gt_row gt_center">7 (7.3%)</td>
+<td headers="stat_0" class="gt_row gt_center">18 (7.1%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">INJURY, POISONING AND PROCEDURAL COMPLICATIONS</td>
+<td headers="stat_1" class="gt_row gt_center">4 (4.7%)</td>
+<td headers="stat_2" class="gt_row gt_center">5 (6.9%)</td>
+<td headers="stat_3" class="gt_row gt_center">5 (5.2%)</td>
+<td headers="stat_0" class="gt_row gt_center">14 (5.5%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">RENAL AND URINARY DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">4 (4.7%)</td>
+<td headers="stat_2" class="gt_row gt_center">3 (4.2%)</td>
+<td headers="stat_3" class="gt_row gt_center">3 (3.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">10 (3.9%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">METABOLISM AND NUTRITION DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">6 (7.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">2 (2.8%)</td>
+<td headers="stat_3" class="gt_row gt_center">1 (1.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">9 (3.5%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">VASCULAR DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">3 (3.5%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">3 (3.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">7 (2.8%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">EYE DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">2 (2.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">2 (2.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">5 (2.0%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">SURGICAL AND MEDICAL PROCEDURES</td>
+<td headers="stat_1" class="gt_row gt_center">2 (2.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">2 (2.8%)</td>
+<td headers="stat_3" class="gt_row gt_center">1 (1.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">5 (2.0%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">EAR AND LABYRINTH DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">1 (1.2%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">2 (2.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">4 (1.6%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">CONGENITAL, FAMILIAL AND GENETIC DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">2 (2.8%)</td>
+<td headers="stat_3" class="gt_row gt_center">1 (1.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">3 (1.2%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">NEOPLASMS BENIGN, MALIGNANT AND UNSPECIFIED (INCL CYSTS AND POLYPS)</td>
+<td headers="stat_1" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">2 (2.1%)</td>
+<td headers="stat_0" class="gt_row gt_center">3 (1.2%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">REPRODUCTIVE SYSTEM AND BREAST DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">2 (2.3%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">3 (1.2%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">HEPATOBILIARY DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">1 (1.2%)</td>
+<td headers="stat_2" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_3" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">1 (0.4%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">IMMUNE SYSTEM DISORDERS</td>
+<td headers="stat_1" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_3" class="gt_row gt_center">1 (1.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">1 (0.4%)</td></tr>
+    <tr><td headers="label" class="gt_row gt_left" style="font-weight: bold;">SOCIAL CIRCUMSTANCES</td>
+<td headers="stat_1" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (1.4%)</td>
+<td headers="stat_3" class="gt_row gt_center">0 (0.0%)</td>
+<td headers="stat_0" class="gt_row gt_center">1 (0.4%)</td></tr>
+  </tbody>
+  <tfoot class="gt_sourcenotes">
+    <tr>
+      <td class="gt_sourcenote" colspan="5">TEAE = Treatment-emergent adverse event.</td>
+    </tr>
+    <tr>
+      <td class="gt_sourcenote" colspan="5">N = Number of subjects in the safety population; n = Number of subjects with at least one event.</td>
+    </tr>
+    <tr>
+      <td class="gt_sourcenote" colspan="5">Percentages are calculated using the number of safety subjects in the corresponding treatment group.</td>
+    </tr>
+    <tr>
+      <td class="gt_sourcenote" colspan="5">Subjects with multiple events within the same system organ class are counted only once.</td>
+    </tr>
+    <tr>
+      <td class="gt_sourcenote" colspan="5">System organ classes are sorted by descending overall subject incidence.</td>
+    </tr>
+  </tfoot>
+  <tfoot class="gt_footnotes">
+    <tr>
+      <td class="gt_footnote" colspan="5"><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span> <span class='gt_from_md'>n (%)</span></td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+
+Exit status: 0 

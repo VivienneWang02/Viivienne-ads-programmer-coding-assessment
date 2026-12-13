@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# R and RStudio files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+__MACOSX/
+Thumbs.db
